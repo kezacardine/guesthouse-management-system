@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/service/CustomerService.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/service/BookingService.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/model/UserSession.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/service/EmailOTPService.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/util/EmailService.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/service/impl/CustomerServiceImpl.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/dao/EmailOTPDao.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/controller/Server.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/dao/SignupDao.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/model/Customer.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/service/impl/RoomServiceImpl.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/model/EmailOTP.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/dao/BookingDao.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/service/impl/SignupServiceImpl.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/service/RoomService.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/service/impl/BookingServiceImpl.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/model/RoomTbl.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/model/Signup.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/model/Booking.java</file>
+            <file>file:/C:/Users/Hp/Documents/NetBeansProjects/GuesthouseMgtSystemServer269544/src/service/SignupService.java</file>
+        </group>
+    </open-files>
+</project-private>
